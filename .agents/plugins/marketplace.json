@@ -49,6 +49,29 @@
         "developerName": "tadazly",
         "websiteURL": "https://github.com/tadazly/egret-agent-inspector"
       }
+    },
+    {
+      "name": "mvp-agent",
+      "version": "0.3.0",
+      "description": "在局域网内把任务交给另一台电脑的 Codex，并将进展和结果送回发起聊天。",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tadazly/mvp-agent.git",
+        "path": "./plugins/mvp-agent",
+        "ref": "v0.3.0"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "interface": {
+        "displayName": "MVP Agent",
+        "shortDescription": "跨电脑委托任务，在原聊天接收回报",
+        "longDescription": "多个 Codex 聊天可以共用一台电脑的主调度。每个任务使用独立工作会话，支持中途补充要求、排队、引导、中断、状态查询和断线补发。",
+        "developerName": "tadazly",
+        "websiteURL": "https://github.com/tadazly/mvp-agent"
+      }
     }
   ]
 }

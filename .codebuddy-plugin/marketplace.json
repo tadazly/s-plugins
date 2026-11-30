@@ -36,6 +36,22 @@
         "path": "plugins/egret-agent-inspector",
         "ref": "v5.2.1"
       }
+    },
+    {
+      "name": "mvp-agent",
+      "description": "在局域网内把任务交给另一台电脑的 Codex，并将进展和结果送回发起聊天。",
+      "version": "0.3.0",
+      "author": {
+        "name": "tadazly"
+      },
+      "homepage": "https://github.com/tadazly/mvp-agent",
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tadazly/mvp-agent.git",
+        "path": "plugins/mvp-agent",
+        "ref": "v0.3.0"
+      }
     }
   ]
 }
