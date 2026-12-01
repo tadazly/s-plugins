@@ -52,13 +52,13 @@
     },
     {
       "name": "mvp-agent",
-      "version": "0.3.2",
+      "version": "0.5.1",
       "description": "在局域网内把任务交给另一台电脑的 Codex，并将进展和结果送回发起聊天。",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/tadazly/mvp-agent.git",
         "path": "./plugins/mvp-agent",
-        "ref": "v0.3.2"
+        "ref": "v0.5.1"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -68,7 +68,7 @@
       "interface": {
         "displayName": "MVP Agent",
         "shortDescription": "跨电脑委托任务，在原聊天接收回报",
-        "longDescription": "多个 Codex 聊天可以共用一台电脑的主调度。每个任务使用独立工作会话，支持中途补充要求、排队、引导、中断、状态查询和断线补发。",
+        "longDescription": "同一台电脑可与多台主机配对，聊天可分别选择主机。每台主机共用一个主调度，每个任务有独立工作会话，支持双向文件附件、断点续传、引导、排队、中断和状态查询。",
         "developerName": "tadazly",
         "websiteURL": "https://github.com/tadazly/mvp-agent"
       }
