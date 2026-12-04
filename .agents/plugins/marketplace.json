@@ -52,13 +52,13 @@
     },
     {
       "name": "mvp-agent",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "description": "在局域网内把任务交给另一台电脑的 Codex，并将进展和结果送回发起聊天。",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/tadazly/mvp-agent.git",
         "path": "./plugins/mvp-agent",
-        "ref": "v0.6.0"
+        "ref": "v0.6.1"
       },
       "policy": {
         "installation": "AVAILABLE",
